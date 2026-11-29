@@ -166,3 +166,10 @@ MIT License
 ## Credits
 
 Adem Kouki - [GitHub](https://github.com/Ademking)
+
+
+## 📌 重要声明
+本项目仅供个人学习研究使用。**未经作者书面许可，禁止商用、二次打包、转售分发。**
+允许个人自用与 Fork。
+## 💬 反馈
+疑问与 Bug 请提交 Issue。
